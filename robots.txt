@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://travio9.github.io/edenbridgeacademy.ac/sitemap.xml
